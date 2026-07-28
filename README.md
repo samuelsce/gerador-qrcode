@@ -25,9 +25,6 @@ cd gerador-qrcode
 
 Depois é só abrir o `index.html` no navegador (recomendo usar a extensão **Live Server** no VS Code).
 
-## 📸 Preview
-
-![preview](./img/preview.png)
 
 ## 🔗 Demo
 
