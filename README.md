@@ -36,4 +36,3 @@ Nesse projeto entendi na prática a diferença entre colocar um `<script>` no `<
 
 ---
 
-Projeto feito durante o curso de desenvolvimento web na Udemy.
